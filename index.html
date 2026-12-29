@@ -62,6 +62,176 @@ header,.footer,.navlinks{background:var(--ivory)}
 @media(max-width:760px){.hero-film{box-shadow:8px 8px 0 var(--yellow)}.event-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.event-option{padding:18px}.event-option h3{font-size:24px}.event-option p{font-size:14px}}
 @media(max-width:510px){.event-options{grid-template-columns:1fr}.event-option h3{font-size:27px}}
 
+/* Dedicated founder and brand story page */
+[hidden]{display:none!important}
+.navlinks a[aria-current="page"]{color:var(--rust);text-decoration:underline;text-decoration-color:var(--rust);text-underline-offset:6px;text-decoration-thickness:2px}
+.about-page{padding:64px 0 84px;background:var(--ivory)}
+.about-page h1{font-size:clamp(39px,5.25vw,72px);color:var(--cocoa);margin:0 0 38px;line-height:1.04}
+.about-grid{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(36px,5vw,70px);align-items:start}
+.founder-photo{position:relative;margin:0;padding:0 11px 11px 0}
+.founder-photo img{width:100%;height:auto;border-radius:20px;box-shadow:10px 10px 0 var(--yellow);border:2px solid var(--cocoa)}
+.founder-photo figcaption{font-size:14px;color:var(--muted);font-weight:650;margin-top:24px;padding-right:8px;line-height:1.5}
+.founder-photo .tile-decor{right:0;top:-12px}
+.about-copy{min-width:0;color:var(--ink);font-size:16px;line-height:1.72}
+.about-copy p{margin:0 0 22px;line-height:1.72}
+.about-copy p:first-child{font-size:18px;color:var(--cocoa);font-weight:560}
+.about-copy strong{font-weight:800}
+.about-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+@media(min-width:761px) and (max-width:930px){
+  nav{min-height:74px;gap:12px}.brand img{width:70px;height:70px}.brand-text{display:block;font-size:14px}
+  .menu{display:inline-flex;border:1px solid var(--cocoa);background:var(--paper);border-radius:8px;padding:9px 14px;align-items:center;gap:8px;font-weight:700;color:var(--cocoa)}
+  .navlinks{display:none;position:absolute;left:0;right:0;top:74px;background:var(--ivory);padding:19px;box-shadow:0 7px 8px #0002;align-items:stretch;flex-direction:column;gap:0}
+  .navlinks.open{display:flex}.navlinks>a{padding:12px 10px}.nav-actions{margin-top:12px}.nav-actions .button{width:100%}
+}
+@media(max-width:760px){.about-page{padding:40px 0 52px}.about-page h1{margin-bottom:28px}.about-grid{grid-template-columns:1fr;gap:24px}.founder-photo{width:min(100%,520px);justify-self:center}.founder-photo img{box-shadow:7px 7px 0 var(--yellow);border-radius:16px}.about-copy{font-size:16px}.about-copy p:first-child{font-size:17px}.about-copy p{margin-bottom:19px}}
+
+
+.gallery-heading-link{color:inherit;text-decoration:none}.gallery-heading-link:hover{text-decoration:underline;text-underline-offset:4px}
+.event-option .gallery-btn{margin-top:9px;background:var(--paper);color:var(--cocoa);border:1.5px solid var(--cocoa);text-align:center;align-self:start}
+.event-option .gallery-btn:hover{background:var(--cocoa);color:var(--paper)}
+.gallery-page{padding:48px 0 80px;background:var(--ivory)}
+.gallery-page h1{font-size:clamp(42px,6vw,76px);line-height:1.05;color:var(--cocoa);margin:12px 0 20px}
+.gallery-page .back-link{font-weight:750;color:var(--cocoa);text-decoration:none;font-size:14px}
+.gallery-page .back-link:hover{text-decoration:underline}
+.gallery-tabs{display:flex;flex-wrap:wrap;justify-content:flex-start;min-height:0;gap:8px;margin:0 0 28px}
+.gallery-tabs a{border:1px solid var(--cocoa);border-radius:50px;padding:8px 14px;font-size:14px;font-weight:700;color:var(--cocoa);text-decoration:none;background:var(--paper)}
+.gallery-tabs a[aria-current="page"]{background:var(--cocoa);color:var(--ivory)}
+.event-gallery{padding:25px 0 28px;border-top:1px solid var(--line);scroll-margin-top:106px}
+.event-gallery h2{color:var(--cocoa);font-size:clamp(24px,3vw,38px);line-height:1.13;margin:0}
+.event-gallery .gallery-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}
+.carousel-actions{display:flex;gap:8px;flex-shrink:0}
+.carousel-actions button{width:43px;height:43px;border-radius:50%;border:1px solid var(--cocoa);background:var(--paper);color:var(--cocoa);font-size:23px;cursor:pointer;line-height:1}
+.carousel-actions button:hover:not(:disabled){background:var(--yellow)}.carousel-actions button:disabled{opacity:.35;cursor:default}
+.photo-track{display:flex;overflow-x:auto;gap:12px;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding:0 0 9px;scrollbar-color:var(--cocoa) transparent;scrollbar-width:thin}
+.gallery-photo{display:block;flex:0 0 min(calc(var(--photo-ratio) * clamp(220px,30vw,345px)),85%);height:clamp(220px,30vw,345px);margin:0;scroll-snap-align:start;overflow:hidden;border-radius:12px;background:#e4d8c8;border:1px solid var(--line)}
+.gallery-photo img{width:100%;height:100%;object-fit:contain;display:block}
+.gallery-pending-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:20px 0 0}
+.gallery-pending-list li{border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:18px;font-size:17px;font-weight:750;color:var(--cocoa)}
+.gallery-page .pending-title{font-size:24px;color:var(--cocoa);margin:28px 0 0}
+.gallery-page .page-note{font-size:14px;color:var(--muted);margin:8px 0 0}
+@media(max-width:760px){.gallery-page{padding:30px 0 52px}.gallery-pending-list{grid-template-columns:1fr}.gallery-tabs a{font-size:13px;padding:7px 12px}.event-gallery{padding:20px 0}.event-gallery .gallery-row{align-items:flex-start}.carousel-actions button{width:36px;height:36px;font-size:19px}.gallery-photo{flex-basis:min(calc(var(--photo-ratio) * 260px),88%);height:260px}}
+
+
+/* A tabletop-inspired visual direction, built around the original brand palette. */
+:root{--deep:#4b362f;--cream:#fff8eb;--bright:#ffd25a;--mint:#83bba5}
+header{border-bottom:2px solid var(--cocoa)}
+.hero{background-color:var(--brown);background-image:radial-gradient(circle at 8% 12%,#ffffff13 0 1.5px,transparent 2.5px),radial-gradient(ellipse at 87% 2%,#9a735c 0,transparent 53%);background-size:27px 27px,100% 100%}
+.hero-layout{position:relative;z-index:1}
+.hero-copy{position:relative}
+.hero .eyebrow{display:inline-block;width:fit-content;margin-top:0;margin-bottom:20px;padding:8px 13px;border:1px solid #fff8eb72;border-radius:20px;font-size:clamp(10px,1vw,12px);letter-spacing:.11em;background:#4b362f44;color:var(--ivory)}
+.hero h1 em{color:var(--bright);text-shadow:3px 4px 0 #45332788}
+.hero h1{letter-spacing:-.07em}
+.hero-film{border-radius:26px;border:4px solid var(--ivory);box-shadow:12px 12px 0 var(--yellow),19px 19px 0 #46322980}
+.hero-media:before{content:"";position:absolute;z-index:-1;width:90%;height:84%;left:-24px;top:-19px;border:2px solid #f5c64d65;border-radius:30px;transform:rotate(-5deg);pointer-events:none}
+.hero .tile-decor{transform:rotate(12deg);box-shadow:4px 4px 0 #392b27}
+.hero:after{content:"";display:block;height:16px;background:repeating-conic-gradient(var(--yellow) 0% 25%,var(--cocoa) 0% 50%) 0 0/24px 24px}
+.hero .button{border-radius:12px;min-height:51px}
+.hero .button.primary{box-shadow:3px 4px 0 #34251d}
+.section-head h2,.gallery-page h1,.about-page h1{font-weight:850}
+#events{position:relative;background:var(--ivory)}
+#events .section-head{padding-bottom:10px;border-bottom:3px solid var(--cocoa)}
+.event-options{align-items:stretch}
+.event-option{position:relative;border:2px solid var(--cocoa);border-radius:19px;box-shadow:5px 5px 0 var(--cocoa);overflow:hidden;isolation:isolate;min-height:300px;padding:24px;transition:transform .18s ease,box-shadow .18s ease}
+.event-option:before{content:"";position:absolute;z-index:-1;width:180px;height:180px;right:-75px;top:-62px;border:24px solid #fff8eb60;border-radius:50%;pointer-events:none}
+.event-option:nth-child(even):before{border-radius:24px;transform:rotate(28deg)}
+.event-option:hover{transform:translateY(-4px);box-shadow:7px 9px 0 var(--cocoa)}
+.category-mark{width:64px;height:64px;box-shadow:3px 3px 0 var(--cocoa);font-size:30px;border:2px solid var(--cocoa);border-radius:15px;transform:rotate(-5deg)}
+.event-option:nth-child(even) .category-mark{transform:rotate(5deg)}
+.event-option h3{margin-top:5px;font-weight:850}
+.event-option .button{border-radius:9px;min-height:42px}
+.event-option .gallery-btn{background:var(--cocoa);color:var(--ivory);border-color:var(--cocoa);margin-top:2px;width:100%;justify-content:space-between;font-size:14px}
+.event-option .gallery-btn:hover{background:#30221d;color:white}
+.stories{margin-top:52px;padding:28px 26px 30px;background:var(--cocoa);color:var(--ivory);border-radius:23px;border:2px solid var(--cocoa);box-shadow:6px 6px 0 var(--yellow)}
+.stories-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:22px}
+.stories-head h3{font-size:clamp(31px,3.8vw,48px);font-weight:850;line-height:1.04}
+.stories-head a{color:var(--yellow);font-weight:750;font-size:14px;white-space:nowrap}
+.stories-head a:hover{text-decoration:underline}
+.story-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;align-items:stretch}
+.story-card{position:relative;color:var(--cocoa);background:var(--paper);border:2px solid var(--cocoa);border-radius:15px;overflow:hidden;padding:7px;display:flex;flex-direction:column;transition:transform .18s ease;box-shadow:2px 3px 0 #1f1713}
+.story-card:nth-child(odd){transform:rotate(-1.5deg)}
+.story-card:nth-child(even){transform:rotate(1.5deg)}
+.story-card:hover{transform:translateY(-4px) rotate(0deg)}
+.story-card img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;background:var(--sand)}
+.story-card strong{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 6px 7px;font-size:15px;line-height:1.25;flex:1}
+.story-card strong span{font-size:20px;color:var(--rust)}
+.upcoming{border-block:2px solid var(--cocoa)}
+#past-events .event.card,.shop .product.card{border:2px solid var(--cocoa);box-shadow:4px 4px 0 var(--cocoa)}
+.shop{border-top:2px solid var(--cocoa)}
+.contact{background-image:radial-gradient(circle,#fff8eb15 0 1.5px,transparent 2px);background-size:22px 22px}
+.gallery-page{background-image:linear-gradient(180deg,#f8eaca 0,transparent 310px);background-color:var(--ivory)}
+.gallery-page h1{letter-spacing:-.06em}
+.gallery-tabs a{border:1.5px solid var(--cocoa);box-shadow:1px 2px 0 var(--cocoa)}
+.gallery-page .gallery-tabs a:hover{background:var(--yellow);color:var(--cocoa)}
+.event-index{padding:21px 0 29px;margin:0 0 18px;scroll-margin-top:12px}
+.event-index h2{color:var(--cocoa);font-size:clamp(24px,3vw,34px);line-height:1.08;margin:0 0 15px}
+.event-index-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;list-style:none;padding:0;margin:0}
+.event-index-grid li{min-width:0}
+.event-index-grid a{height:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:15px 16px;min-height:76px;border:2px solid var(--cocoa);border-radius:13px;background:var(--yellow);box-shadow:3px 3px 0 var(--cocoa);color:var(--cocoa);font-weight:800;font-size:16px;line-height:1.25;transition:transform .18s ease}
+.event-index-grid li:nth-child(2) a{background:var(--coral)}
+.event-index-grid li:nth-child(3) a{background:var(--paper)}
+.event-index-grid li:nth-child(4) a{background:var(--paper)}
+.event-index-grid li:nth-child(5) a{background:var(--jade)}
+.event-index-grid li:nth-child(6) a{background:var(--lavender)}
+.event-index-grid a:hover{transform:translateY(-3px)}
+.event-index-grid .event-index-label{display:block}
+.event-index-grid small{display:block;font-weight:550;font-size:12px;margin-top:4px;color:var(--cocoa)}
+.event-index-arrow{font-size:20px;flex-shrink:0}
+.event-gallery{position:relative;border-top:2px solid var(--cocoa);scroll-margin-top:10px;padding-top:26px;padding-bottom:30px}
+.event-gallery h2{font-weight:850}
+.event-gallery .gallery-photo{border:2px solid var(--cocoa);border-radius:14px;background:#eadcc9}
+.event-gallery .photo-track{scrollbar-color:var(--brown) #dcccba;padding-bottom:12px}
+.carousel-actions button{background:var(--yellow);box-shadow:2px 2px 0 var(--cocoa);border-width:1.5px}
+.carousel-actions button:disabled{box-shadow:none;background:var(--paper)}
+.event-back{display:inline-block;color:var(--cocoa);font-weight:750;font-size:13px;margin-top:8px;text-decoration:underline;text-underline-offset:3px}
+.pending-event{border-top:1px dashed var(--brown);padding:20px 0;scroll-margin-top:10px}
+.pending-event h2{font-family:var(--display);font-size:clamp(24px,3vw,35px);color:var(--cocoa);margin-bottom:6px}
+.pending-event p{font-size:14px;color:var(--muted)}
+.gallery-pending-list li{border:2px solid var(--cocoa);box-shadow:3px 3px 0 var(--cocoa);background:var(--paper);border-radius:13px}
+.gallery-pending-list li:nth-child(3n+1){background:#fce5a4}.gallery-pending-list li:nth-child(3n+2){background:#e8c8bc}.gallery-pending-list li:nth-child(3n+3){background:#c9e5d6}
+@media(min-width:1101px){.hero-layout{padding-bottom:72px}}
+@media(max-width:1100px){.event-option{min-height:265px}}
+@media(max-width:760px){.hero-copy .eyebrow{margin-bottom:16px;white-space:normal}.hero-film{box-shadow:7px 7px 0 var(--yellow),12px 12px 0 #46322980}.hero-media:before{left:-9px;top:-9px}.hero:after{height:12px;background-size:20px 20px}.event-option{min-height:0;padding:19px;box-shadow:3px 3px 0 var(--cocoa)}.stories{margin-top:36px;padding:19px 13px 22px}.stories-head{align-items:flex-start;flex-direction:column;gap:7px;margin-bottom:17px}.story-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.story-card strong{font-size:14px}.event-index-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.event-index-grid a{padding:12px;min-height:68px;font-size:14px}.event-index{padding-top:10px}.event-index-grid small{font-size:11px}}
+@media(max-width:360px){.event-index-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.story-card,.event-index-grid a,.event-option{transition:none}.event-option:hover,.event-index-grid a:hover{transform:none}}
+
+
+/* Stronger tagline and accessible, larger button lettering. */
+.hero .hero-tagline{
+ display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;width:100%;max-width:none;
+ margin:0 0 23px;padding:0;border:0;border-radius:0;background:none;color:var(--ivory);
+ font-family:var(--body);font-size:clamp(18px,1.58vw,23px);font-weight:750;
+ line-height:1.35;letter-spacing:-.025em;text-transform:none;
+}
+.hero-tagline .tagline-part{display:inline-flex;align-items:baseline;gap:12px;white-space:nowrap}
+.hero-tagline .tagline-star{font-size:.76em;color:var(--yellow);font-weight:900;line-height:1}
+.button{font-size:17px;font-weight:750;line-height:1.3;min-height:50px;padding:13px 20px;white-space:normal}
+.button.small{font-size:16px;min-height:46px;padding:10px 14px;line-height:1.3;white-space:normal}
+.hero .hero-actions .button{font-size:19px;min-height:55px;line-height:1.25;padding:14px 21px}
+.event-option .button{min-height:46px}
+.event-option .gallery-btn{font-size:16px}
+.eventBottom .button{white-space:normal}
+.menu{font-size:16px}
+.gallery-tabs a{font-size:16px}
+.event-index-grid a{font-size:17px}
+@media(min-width:761px) and (max-width:1100px){
+ .hero .hero-tagline{font-size:20px;gap:6px 9px}
+ .hero-tagline .tagline-part{gap:9px}
+ .button.small{font-size:16px}
+}
+@media(max-width:760px){
+ .hero .hero-tagline{font-size:20px;line-height:1.4;gap:5px 9px;margin-bottom:20px}
+ .hero-tagline .tagline-part{gap:9px}
+ .button{font-size:17px;padding:12px 16px}
+ .button.small,.event-option .gallery-btn{font-size:16px}
+ .hero .hero-actions .button{font-size:18px;padding:13px 17px}
+ .gallery-tabs a{font-size:15px}
+ .event-index-grid a{font-size:16px}
+}
+@media(max-width:380px){
+ .hero .hero-tagline{font-size:18px}
+ .hero .hero-actions .button{width:100%}
+}
+
 </style>
 </head>
 <body>
@@ -69,17 +239,17 @@ header,.footer,.navlinks{background:var(--ivory)}
 <nav class="container" aria-label="Main navigation">
 <a class="brand" href="#top"><img src="assets/logo.webp" alt="Boards to Share logo" width="500" height="500"><span class="brand-text">BOARDS<br>TO SHARE</span></a>
 <button class="menu" type="button" aria-label="Toggle navigation" aria-controls="navlinks" aria-expanded="false">Menu ☰</button>
-<div class="navlinks" id="navlinks"><a href="#events">Events</a><a href="#upcoming">Upcoming Events</a><a href="#shop">Shop Mahjong</a><a href="#contact">Contact</a><div class="nav-actions"><a class="button primary" target="_blank" rel="noopener noreferrer" href="https://wa.me/916364037291?text=Hi%20Boards%20to%20Share%21%20I%20would%20like%20to%20know%20more.">Let’s talk <span aria-hidden="true">↗</span></a></div></div>
+<div class="navlinks" id="navlinks"><a href="about.html" id="aboutNav">About</a><a href="#events" id="galleryNav">Gallery</a><a href="#upcoming">Upcoming Events</a><a href="#shop">Shop Mahjong</a><a href="#contact">Contact</a><div class="nav-actions"><a class="button primary" target="_blank" rel="noopener noreferrer" href="https://wa.me/916364037291?text=Hi%20Boards%20to%20Share%21%20I%20would%20like%20to%20know%20more.">Let’s talk <span aria-hidden="true">↗</span></a></div></div>
 </nav>
 </header>
 <main id="top">
 <section class="hero">
 <div class="container hero-layout">
 <div class="hero-copy">
-<p class="eyebrow">Bengaluru · Games & shared experiences</p>
+<p class="eyebrow hero-tagline"><span class="tagline-part">Games</span> <span class="tagline-part"><span class="tagline-star" aria-hidden="true">✦</span> Shared Experiences</span> <span class="tagline-part"><span class="tagline-star" aria-hidden="true">✦</span> New Connections</span></p>
 <h1>Good games.<em>Great people.</em></h1>
 <p>Make new friends, try something new and turn an ordinary day into a memory worth sharing. There's always room for you at our table.</p>
-<div class="hero-actions"><a class="button primary" href="#upcoming">Explore upcoming events <span aria-hidden="true">↗</span></a><a class="button outline" href="#shop">Shop Mahjong <span aria-hidden="true">↗</span></a></div>
+<div class="hero-actions"><a class="button primary" href="#upcoming">Upcoming Events <span aria-hidden="true">↗</span></a><a class="button outline" href="#shop">Shop Mahjong <span aria-hidden="true">↗</span></a></div>
 </div>
 <figure class="hero-media" style="margin:0">
 <div class="tile-decor" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -89,16 +259,16 @@ header,.footer,.navlinks{background:var(--ivory)}
 </div>
 </section>
 <section class="section" id="events">
-<div class="container"><div class="section-head"><div><h2>Find your kind of fun.</h2><p>From a team get-together to a game night with friends, find the experience that suits you.</p></div></div>
+<div class="container"><div class="section-head"><div><h2>Explore our gallery.</h2><p>Discover the moments we’ve shared across our events.</p></div></div>
 <div class="event-options">
-<article class="event-option card" id="corporate"><span class="category-mark" aria-hidden="true">🎲</span><h3>Corporate Events</h3><p>Bring your team together through play, with experiences designed to build connections and make memories.</p><a class="button outline small" target="_blank" rel="noopener noreferrer" href="https://wa.me/916364037291?text=Hi%20Boards%20to%20Share%21%20I%20would%20like%20to%20enquire%20about%20a%20corporate%20event.">Plan a corporate event <span aria-hidden="true">↗</span></a></article>
-<article class="event-option card" id="private"><span class="category-mark" aria-hidden="true">🎉</span><h3>Private Events</h3><p>Make your next celebration or gathering extra special with a game-filled experience for your group.</p><a class="button outline small" target="_blank" rel="noopener noreferrer" href="https://wa.me/916364037291?text=Hi%20Boards%20to%20Share%21%20I%20would%20like%20to%20enquire%20about%20a%20private%20event.">Plan a private event <span aria-hidden="true">↗</span></a></article>
-<article class="event-option card" id="ticketed"><span class="category-mark" aria-hidden="true">🎟️</span><h3>Ticketed Events</h3><p>Join our public game days, learn-to-play workshops and collaborative experiences.</p><a href="#upcoming" class="button outline small">See upcoming events ↗</a></article>
-<article class="event-option card" id="mahjong-events"><span class="category-mark" aria-hidden="true">🀄</span><h3>Mahjong</h3><p>Learn the game, practise your skills and meet other Mahjong players through our workshops and game sessions.</p><a class="button outline small" target="_blank" rel="noopener noreferrer" href="https://wa.me/916364037291?text=Hi%20Boards%20to%20Share%21%20I%20would%20like%20to%20know%20more%20about%20upcoming%20Mahjong%20events%20and%20workshops.">Explore Mahjong <span aria-hidden="true">↗</span></a></article>
-</div></div>
+<article class="event-option card" id="corporate"><span class="category-mark" aria-hidden="true">🎲</span><h3><a class="gallery-heading-link" href="corporate-events.html" target="_blank" rel="noopener">Corporate Events</a></h3><p>Bring your team together through play, with experiences designed to build connections and make memories.</p><a class="button outline small" target="_blank" rel="noopener noreferrer" href="https://wa.me/916364037291?text=Hi%20Boards%20to%20Share%21%20I%20would%20like%20to%20enquire%20about%20a%20corporate%20event.">Plan a corporate event <span aria-hidden="true">↗</span></a><a href="corporate-events.html" target="_blank" rel="noopener" class="button gallery-btn small">View gallery <span aria-hidden="true">↗</span></a></article>
+<article class="event-option card" id="private"><span class="category-mark" aria-hidden="true">🎉</span><h3><a class="gallery-heading-link" href="private-events.html" target="_blank" rel="noopener">Private Events</a></h3><p>Make your next celebration or gathering extra special with a game-filled experience for your group.</p><a class="button outline small" target="_blank" rel="noopener noreferrer" href="https://wa.me/916364037291?text=Hi%20Boards%20to%20Share%21%20I%20would%20like%20to%20enquire%20about%20a%20private%20event.">Plan a private event <span aria-hidden="true">↗</span></a><a href="private-events.html" target="_blank" rel="noopener" class="button gallery-btn small">View gallery <span aria-hidden="true">↗</span></a></article>
+<article class="event-option card" id="ticketed"><span class="category-mark" aria-hidden="true">🎟️</span><h3><a class="gallery-heading-link" href="ticketed-events.html" target="_blank" rel="noopener">Ticketed Events</a></h3><p>Join our public game days, learn-to-play workshops and collaborative experiences.</p><a href="#upcoming" class="button outline small">See upcoming events ↗</a><a href="ticketed-events.html" target="_blank" rel="noopener" class="button gallery-btn small">View gallery <span aria-hidden="true">↗</span></a></article>
+<article class="event-option card" id="mahjong-events"><span class="category-mark" aria-hidden="true">🀄</span><h3><a class="gallery-heading-link" href="mahjong.html" target="_blank" rel="noopener">Mahjong</a></h3><p>Learn the game, practise your skills and meet other Mahjong players through our workshops and game sessions.</p><a class="button outline small" target="_blank" rel="noopener noreferrer" href="https://wa.me/916364037291?text=Hi%20Boards%20to%20Share%21%20I%20would%20like%20to%20know%20more%20about%20upcoming%20Mahjong%20events%20and%20workshops.">Explore Mahjong <span aria-hidden="true">↗</span></a><a href="mahjong.html" target="_blank" rel="noopener" class="button gallery-btn small">View gallery <span aria-hidden="true">↗</span></a></article>
+</div><section class="stories" aria-labelledby="story-title"><div class="stories-head"><h3 id="story-title">The fun is real.</h3><a href="ticketed-events.html">All ticketed events ↗</a></div><div class="story-grid"><a class="story-card" href="ticketed-events.html#morning-club-depot-18"><img src="assets/highlights/morning-club-depot-18.webp" alt="Morning Club @ Depot 18 event" loading="lazy" decoding="async" width="500" height="667"><strong>Morning Club @ Depot 18<span aria-hidden="true">↗</span></strong></a><a class="story-card" href="ticketed-events.html#monkey-bar"><img src="assets/highlights/monkey-bar.webp" alt="Monkey Bar event" loading="lazy" decoding="async" width="500" height="667"><strong>Monkey Bar<span aria-hidden="true">↗</span></strong></a><a class="story-card" href="ticketed-events.html#kico"><img src="assets/highlights/kico.webp" alt="Kico event" loading="lazy" decoding="async" width="500" height="667"><strong>Kico<span aria-hidden="true">↗</span></strong></a><a class="story-card" href="ticketed-events.html#amoeba"><img src="assets/highlights/amoeba.webp" alt="Amoeba event" loading="lazy" decoding="async" width="500" height="667"><strong>Amoeba<span aria-hidden="true">↗</span></strong></a></div></section></div>
 </section>
 <section class="section upcoming" id="upcoming">
-<div class="container"><div class="section-head"><div><h2>What's coming up?</h2><p>Find your next reason to get together.</p></div><a class="button outline small" href="#past-events">Past events ↓</a></div>
+<div class="container"><div class="section-head"><div><h2>What's coming up?</h2><p>Find your next reason to get together.</p></div><a class="button outline small" href="ticketed-events.html">Past event gallery ↗</a></div>
 <div class="eventGrid" id="future"></div><div class="empty-state" id="noEvents"><div><h3>New dates coming soon!</h3><p>Follow Boards to Share on Instagram for the latest event announcements.</p></div><a href="https://www.instagram.com/boardstoshare/" target="_blank" rel="noopener noreferrer" class="button primary">Follow us on Instagram ↗</a></div>
 </div></section>
 <section class="section" id="past-events"><div class="container"><div class="section-head"><div><h2>Moments worth sharing.</h2><p>Explore some of our past ticketed events.</p></div><a href="https://www.instagram.com/boardstoshare/" target="_blank" rel="noopener noreferrer" class="button outline small">More on Instagram ↗</a></div><div class="eventGrid" id="past"><article class="event card" data-category="ticketed mahjong" data-date="2026-11-14"><div class="poster mahjong"><span class="date">NOV<br>14</span><span class="giant">🀄</span><span class="dec">✳</span></div><div class="eventBody"><span class="tag">Mahjong · Learn to play</span><h3>Intro to Mahjong</h3><p>Curious about Mahjong? Learn the basics, build hands and play guided rounds. Beginner-friendly!</p><div class="meta">📍 KICO, Bangalore<br>🕚 11:00 AM – 2:00 PM · 14 Nov 2026</div><div class="eventBottom"><span class="price">₹1,800</span><a class="button outline small" target="_blank" rel="noopener" href="https://wa.me/916364037291?text=Hi!%20I%27d%20like%20to%20book%20Intro%20to%20Mahjong%20on%2014%20November.">Book via WhatsApp ↗</a></div></div></article><article class="event card" data-category="ticketed" data-date="2026-11-29"><div class="poster sculpt"><span class="date">NOV<br>29</span><span class="giant">🌿</span><span class="dec">☀️</span></div><div class="eventBody"><span class="tag">Wellness & collabs</span><h3>The Sculpt Edit</h3><p>A refreshing morning of movement, mindful moments, good food and games with great company.</p><div class="meta">📍 Vanasuru, Mysuru<br>🕖 7:00 AM – 11:00 AM · 29 Nov 2026</div><div class="eventBottom"><span class="price">₹1,499</span><a class="button outline small" target="_blank" rel="noopener" href="https://wa.me/916364037291?text=Hi!%20I%27d%20like%20to%20enquire%20about%20The%20Sculpt%20Edit%20on%2029%20November.">Enquire ↗</a></div></div></article><article class="event card" data-category="ticketed" data-date="2026-10-11"><div class="poster games"><span class="date">PAST<br>EVENT</span><span class="giant">🎳</span><span class="dec">🎮</span></div><div class="eventBody"><span class="tag">Social game days</span><h3>Sunday Game Day</h3><p>Board games, arcade games and bowling. A playful Sunday at Amoeba, Church Street.</p><div class="meta">📍 Amoeba, Church Street, Bangalore<br>🕛 12:00 PM – 4:00 PM · 11 Oct 2026</div><div class="eventBottom"><span class="price">Past event</span><a class="button outline small" href="https://www.instagram.com/boardstoshare/" target="_blank" rel="noopener">See highlights ↗</a></div></div></article></div></div></section>
