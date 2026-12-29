@@ -242,6 +242,21 @@ header{border-bottom:2px solid var(--cocoa)}
 .screenshot-window img{position:absolute;width:100%;height:auto;max-width:none;top:calc(-100% * var(--screen-top));object-fit:initial}
 @media(max-width:760px){.home-about{margin-top:42px;padding:30px 0 7px}.home-about h2{margin-bottom:24px}}
 
+
+/* Uniform, edge-to-edge gallery teasers. The frame, not the image's
+   intrinsic dimensions, defines the display size. */
+.story-grid{align-items:stretch}
+.story-card:nth-child(n){transform:none}
+.story-card:nth-child(n):hover{transform:translateY(-3px)}
+.story-card{padding:7px;min-width:0}
+.story-card .story-media{display:block;width:100%;aspect-ratio:3/4;position:relative;overflow:hidden;border-radius:8px;background:var(--sand)}
+.story-card .story-media img{display:block;position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center;border-radius:0}
+.story-card strong{min-height:44px;flex:1;align-items:center;padding:9px 5px 5px}
+.story-card strong .story-label{font-size:inherit;color:inherit;min-width:0;overflow-wrap:anywhere}
+.story-card strong .story-arrow{flex-shrink:0}
+@media(max-width:760px){.story-card{padding:5px}.story-card strong{min-height:42px;padding:7px 4px 4px;line-height:1.2}}
+@media(prefers-reduced-motion:reduce){.story-card:nth-child(n):hover{transform:none}}
+
 </style>
 </head>
 <body>
@@ -285,7 +300,7 @@ header{border-bottom:2px solid var(--cocoa)}
 <div class="about-copy"><p><strong>I'm Shalaka, the Founder of Boards To Share and also the host for every event.</strong> My love for board games started around a table full of friends and family, snacks and friendly arguments over the rules. I wanted to recreate that same feeling of laughter, connection, and unforgettable moments for everyone else.</p><p>Boards To Share started with a simple belief — that the best conversations, friendships, and memories happen around a table, not a screen. We host board game events across Bangalore at cozy cafes and restaurants, where strangers become teammates, friendly rivalries spark endless laughter, and every game night turns into an unforgettable story to retell. Whether you're a first-timer or a seasoned strategist, there's always a seat waiting for you, a game you'll love, and a table full of people ready to share it with you.</p><p>Beyond our community game nights, we bring that same energy to corporate events designed for genuine team bonding, and to private events for birthdays, celebrations, and social gatherings of every kind.</p><p>We're also passionate about Mahjong — we teach it from scratch in a fun, welcoming way, and we sell beautiful Mahjong sets so you can keep the game going long after the event ends.</p>
 <div class="about-actions"><a class="button primary" href="#upcoming">Upcoming Events <span aria-hidden="true">↗</span></a><a class="button outline" href="#shop">Shop Mahjong <span aria-hidden="true">↗</span></a></div>
 </div></div></section>
-<section class="stories" aria-labelledby="story-title"><div class="stories-head"><h3 id="story-title">The fun is real.</h3><a href="#events">All galleries ↑</a></div><div class="story-grid"><a class="story-card" href="ticketed-events.html#morning-club-depot-18"><img src="assets/highlights/morning-club-depot-18.webp" alt="Morning Club @ Depot 18 event" loading="lazy" decoding="async" width="500" height="667"><strong>Morning Club @ Depot 18<span aria-hidden="true">↗</span></strong></a><a class="story-card" href="ticketed-events.html#monkey-bar"><img src="assets/highlights/monkey-bar.webp" alt="Monkey Bar event" loading="lazy" decoding="async" width="500" height="667"><strong>Monkey Bar<span aria-hidden="true">↗</span></strong></a><a class="story-card" href="private-events.html#bangalore-round-table-7"><img src="assets/galleries/bangalore-round-table-7/05.webp" alt="Bangalore Round Table 7 event" loading="lazy" decoding="async" width="900" height="1200"><strong>Bangalore Round Table 7<span aria-hidden="true">↗</span></strong></a><a class="story-card" href="corporate-events.html#go-rally"><img src="assets/galleries/go-rally/02.webp" alt="Go Rally event" loading="lazy" decoding="async" width="900" height="1200"><strong>Go Rally<span aria-hidden="true">↗</span></strong></a></div></section></div>
+<section class="stories" aria-labelledby="story-title"><div class="stories-head"><h3 id="story-title">The fun is real.</h3><a href="#events">All galleries ↑</a></div><div class="story-grid"><a class="story-card" href="ticketed-events.html#morning-club-depot-18" data-story-photo="assets/highlights/morning-club-depot-18.webp"><span class="story-media"><img src="assets/highlights/morning-club-depot-18.webp" alt="Morning Club @ Depot 18 event" loading="lazy" decoding="async" width="500" height="667"></span><strong><span class="story-label">Morning Club @ Depot 18</span><span class="story-arrow" aria-hidden="true">↗</span></strong></a><a class="story-card" href="ticketed-events.html#monkey-bar" data-story-photo="assets/highlights/monkey-bar.webp"><span class="story-media"><img src="assets/highlights/monkey-bar.webp" alt="Monkey Bar event" loading="lazy" decoding="async" width="500" height="667"></span><strong><span class="story-label">Monkey Bar</span><span class="story-arrow" aria-hidden="true">↗</span></strong></a><a class="story-card" href="private-events.html#bangalore-round-table-7" data-story-photo="assets/galleries/bangalore-round-table-7/05.webp"><span class="story-media"><img src="assets/galleries/bangalore-round-table-7/05.webp" alt="Bangalore Round Table 7 event" loading="lazy" decoding="async" width="900" height="1200"></span><strong><span class="story-label">Bangalore Round Table 7</span><span class="story-arrow" aria-hidden="true">↗</span></strong></a><a class="story-card" href="corporate-events.html#go-rally" data-story-photo="assets/galleries/go-rally/02.webp"><span class="story-media"><img src="assets/galleries/go-rally/02.webp" alt="Go Rally event" loading="lazy" decoding="async" width="900" height="1200"></span><strong><span class="story-label">Go Rally</span><span class="story-arrow" aria-hidden="true">↗</span></strong></a></div></section></div>
 </section>
 <section class="section upcoming" id="upcoming">
 <div class="container"><div class="section-head"><div><h2>What's coming up?</h2><p>Find your next reason to get together.</p></div><a class="button outline small" href="ticketed-events.html">Past event gallery ↗</a></div>
@@ -313,5 +328,42 @@ const key=dateParts.year+'-'+dateParts.month+'-'+dateParts.day, future=document.
 const events=[...past.querySelectorAll('.event')].sort((a,b)=>a.dataset.date.localeCompare(b.dataset.date));
 events.forEach(el=>{if(el.dataset.date>=key){future.append(el)}else{el.querySelector('.eventBottom').innerHTML='<span class="price">Past event</span><a class="button outline small" href="https://www.instagram.com/boardstoshare/" target="_blank" rel="noopener noreferrer">See highlights ↗</a>';past.prepend(el)}});
 document.getElementById('noEvents').hidden=future.children.length>0;
+</script>
+<script>
+
+(function rotateStories(){
+ const grid=document.querySelector('.story-grid');
+ if(!grid)return;
+ const cards=[...grid.querySelectorAll('.story-card')];
+ const catalog={"ticketed":[{"id":"morning-club-depot-18","caption":"Morning Club @ Depot 18","title":"Morning Club @ Depot 18","photos":["assets/galleries/morning-club-depot-18/01.webp","assets/galleries/morning-club-depot-18/02.webp","assets/galleries/morning-club-depot-18/03.webp","assets/galleries/morning-club-depot-18/04.webp","assets/galleries/morning-club-depot-18/05.webp","assets/galleries/morning-club-depot-18/06.webp","assets/galleries/morning-club-depot-18/07.webp","assets/galleries/morning-club-depot-18/08.webp"]},{"id":"monkey-bar","caption":"Monkey Bar","title":"Monkey Bar","photos":["assets/galleries/monkey-bar/03.webp","assets/galleries/monkey-bar/04.webp","assets/galleries/monkey-bar/05.webp","assets/galleries/monkey-bar/06.webp","assets/galleries/monkey-bar/07.webp","assets/galleries/monkey-bar/08.webp"]},{"id":"kico","caption":"Kico","title":"Kico","photos":["assets/galleries/kico/02.webp","assets/galleries/kico/03.webp","assets/galleries/kico/04.webp","assets/galleries/kico/05.webp","assets/galleries/kico/06.webp","assets/galleries/kico/07.webp","assets/galleries/kico/08.webp"]},{"id":"amoeba","caption":"Amoeba","title":"Amoeba","photos":["assets/galleries/amoeba/02.webp","assets/galleries/amoeba/03.webp","assets/galleries/amoeba/04.webp","assets/galleries/amoeba/05.webp","assets/galleries/amoeba/06.webp"]}],"private":[{"id":"bangalore-round-table-7","caption":"Bangalore Round Table 7","title":"Bangalore Round Table 7 & Bangalore Ladies Circle 19","photos":["assets/galleries/bangalore-round-table-7/01.webp","assets/galleries/bangalore-round-table-7/02.webp","assets/galleries/bangalore-round-table-7/03.webp","assets/galleries/bangalore-round-table-7/04.webp","assets/galleries/bangalore-round-table-7/05.webp","assets/galleries/bangalore-round-table-7/06.webp"]},{"id":"innerwheel-club","caption":"Innerwheel Club, District 319","title":"Innerwheel Club of Bangalore West, District 319","photos":["assets/galleries/innerwheel-club/01.webp","assets/galleries/innerwheel-club/02.webp","assets/galleries/innerwheel-club/03.webp","assets/galleries/innerwheel-club/04.webp","assets/galleries/innerwheel-club/05.webp","assets/galleries/innerwheel-club/06.webp"]},{"id":"birthday-parties","caption":"Birthday Parties","title":"Birthday Parties","photos":["assets/galleries/birthday-parties/01.webp","assets/galleries/birthday-parties/02.webp","assets/galleries/birthday-parties/03.webp","assets/galleries/birthday-parties/04.webp","assets/galleries/birthday-parties/05.webp","assets/galleries/birthday-parties/06.webp","assets/galleries/birthday-parties/07.webp","assets/galleries/birthday-parties/08.webp"]}],"corporate":[{"id":"bare-necessities","caption":"Bare Necessities","title":"Bare Necessities","photos":["assets/galleries/bare-necessities/05.webp"]},{"id":"go-rally","caption":"Go Rally","title":"Go Rally","photos":["assets/galleries/go-rally/02.webp","assets/galleries/go-rally/03.webp","assets/galleries/go-rally/04.webp","assets/galleries/go-rally/06.webp"]},{"id":"the-outlier","caption":"The Outlier","title":"The Outlier","photos":["assets/galleries/the-outlier/01.webp","assets/galleries/the-outlier/02.webp","assets/galleries/the-outlier/03.webp","assets/galleries/the-outlier/04.webp","assets/galleries/the-outlier/05.webp","assets/galleries/the-outlier/06.webp"]},{"id":"maze-concept","caption":"Maze Concept","title":"Maze Concept","photos":["assets/galleries/maze-concept/01.webp","assets/galleries/maze-concept/02.webp","assets/galleries/maze-concept/03.webp"]},{"id":"equilibrium-earth","caption":"Equilibrium Earth","title":"Equilibrium Earth","photos":["assets/galleries/equilibrium-earth/01.webp","assets/galleries/equilibrium-earth/03.webp","assets/galleries/equilibrium-earth/04.webp"]},{"id":"stellaris-venture-advisors-llp","caption":"Stellaris Venture Advisors LLP","title":"Stellaris Venture Advisors LLP","photos":["assets/galleries/stellaris-venture-advisors-llp/01.webp","assets/galleries/stellaris-venture-advisors-llp/02.webp","assets/galleries/stellaris-venture-advisors-llp/03.webp","assets/galleries/stellaris-venture-advisors-llp/05.webp","assets/galleries/stellaris-venture-advisors-llp/06.webp"]}]};
+ const previousKey='boards-to-share:story-selection-v1';
+ const defaults=cards.map(card=>card.dataset.storyPhoto);
+ let previous=defaults;
+ try{
+  const saved=JSON.parse(sessionStorage.getItem(previousKey)||'null');
+  if(Array.isArray(saved)&&saved.every(p=>typeof p==='string'))previous=saved;
+ }catch{}
+ const forbidden=new Set(previous),usedEvents=new Set(),picked=[];
+ const categories=['ticketed','ticketed','private','corporate'];
+ const embedded=!!document.getElementById('gallery-ticketed');
+ const refs=embedded?new Map([...document.querySelectorAll('img[data-story-key]')].map(img=>[img.dataset.storyKey,img])):null;
+ const sourceFor=path=>{if(!embedded)return path;const img=refs.get(path);return img?.dataset.gallerySrc||img?.getAttribute('src')||null};
+ const choose=items=>items[Math.floor(Math.random()*items.length)];
+ for(let i=0;i<cards.length;i++){
+  const category=categories[i],card=cards[i];
+  const candidates=catalog[category].filter(g=>!usedEvents.has(g.id)).map(g=>({...g,available:g.photos.filter(p=>!forbidden.has(p)&&!picked.includes(p)&&sourceFor(p))})).filter(g=>g.available.length);
+  const event=choose(candidates);
+  if(!event)continue;
+  const path=choose(event.available),img=card.querySelector('img');
+  img.src=sourceFor(path);img.alt=event.title+' — event photo';
+  card.href=(embedded?'#':category+'-events.html#')+event.id;
+  card.title=event.title;
+  card.dataset.storyPhoto=path;
+  card.querySelector('.story-label').textContent=event.caption;
+  usedEvents.add(event.id);picked.push(path);
+ }
+ try{sessionStorage.setItem(previousKey,JSON.stringify(cards.map(c=>c.dataset.storyPhoto)))}catch{}
+})();
+
 </script>
 </body></html>
